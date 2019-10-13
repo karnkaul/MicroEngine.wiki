@@ -32,8 +32,9 @@ There are several options, listed in order of increasing complexity (of pre-buil
     1. Click "Browse Source" and select `{repo_path}`
     1. Put `{repo_path}/out` (or a subdirectory) as "Where to build the binaries:"
     1. Click Configure and select your generator:
-        1. Visual Studio 2019: "Visual Studio 16 2019"
-        1. Visual Studio 2017: "Visual Studio 15 2017"; also enter "x64" as the "platform" (Win32 is not supported!)
+        * If using VS 2019: "Visual Studio 16 2019"
+        * If using VS 2017: "Visual Studio 15 2017"
+        1. If using VS 2017, enter "x64" as the "platform" (Win32 is not supported!)
         1. (Optional): If using Clang/LLVM, set "LLVM" as the "platform toolset"
         1. Click Finish (first-time configuration will take some time, successive ones will be much faster)
     1.  After configuring is complete, ensure `UPDATE_SUBMODULES` is checked and click "Generate"
@@ -64,8 +65,11 @@ There are several options, listed in order of increasing complexity (of pre-buil
 
 ### Visual Studio Code / Code::Blocks / Notepad++ / vim / emacs / etc
 #### Requirements
-1. [MinGW x64](http://www.mingw.org/) (with `mingw32-make 4+` and `g++ 7+`)
+1. [MinGW x64](https://sourceforge.net/projects/mingw-w64/) (with `mingw32-make 4+` and `g++ 7+`)
+    1. Note: **make sure** to select `x86_64` as the "Architecture", and to add `/path/to/mingw/bin` to your environment's `PATH` (for CMake to find the compiler)!
 1. (VSCode: Optional) Microsoft [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) extension
+
+>*Note: `mingw` (32-bit, installs via `mingw-get` / MinGW Installation Manager etc) is ***not supported!*** You must use `mingw64` to successfully compile and link `MicroEngine`.*
 
 #### Steps
 1. Open CMake and configure it:
@@ -75,19 +79,19 @@ There are several options, listed in order of increasing complexity (of pre-buil
     1. Click Finish (first-time configuration will take some time, successive ones will be much faster)
     1. After configuring is complete, ensure `UPDATE_SUBMODULES` is checked and click "Generate"
     1. (Optional) Create another CMake build directory `{repo_path}/out/RelWithDebInfo` and repeat, but with `CMAKE_BUILD_TYPE` set to `RelWithDebInfo`
-
-1. If using Code::Blocks:
-    1. Open the generated project
-    1. Build `ALL_BUILD`
-    1. Select `MicroEngine` as the debugging target
-    1. Set `path/to/gdb.exe` as the debugger
-    1. Debug/Run
-1. Open a terminal and navigate to the CMake build directory:
-    1. Type `mingw32-make` and press enter
-    1. Navigate to `MircoEngine`'s build directory (`{repo_path}/Build`)
-    1. To Run: type `./{exe-filename}` and press Enter
-    1. To Debug: type `gdb ./{exe-filename}` and press Enter, at the gdb console type `run` and press Enter
-    1. (VSCode: Optional): If using the C/C++ plugin:
+1. Build and debug/run `MicroEngine`:
+    * Via the terminal: navigate to the CMake build directory, then:
+        1. Type `mingw32-make` and press enter (pass `-jN` to use `N` threads)
+        1. Navigate to `MircoEngine`'s build directory (`{repo_path}/Build`)
+        1. To Run: type `./{exe-filename}` and press Enter
+        1. To Debug: type `gdb ./{exe-filename}` and press Enter, at the gdb console type `run` and press Enter
+    * If using Code::Blocks:
+        1. Open the generated project
+        1. Build `ALL_BUILD`
+        1. Select `MicroEngine` as the debugging target
+        1. Set `path/to/gdb.exe` as the debugger
+        1. Debug/Run the target
+    * If using VSCode with the C/C++ plugin:
         1. Click Terminal and "Configure Default Build Task" and "Configure Task" to automate building and debugging without having to enter the terminal
 
 ## Linux (x64)
@@ -108,16 +112,17 @@ There are several options, listed in order of increasing complexity (of pre-buil
         1. Click Finish (first-time configuration will take some time, successive ones will be much faster)
         1. After configuring is complete, ensure `UPDATE_SUBMODULES` is checked and click "Generate"
         1. (Optional) Create another CMake build directory `{repo_path}/out/RelWithDebInfo` and repeat, but with `CMAKE_BUILD_TYPE` set to `RelWithDebInfo`
-1. If using Code::Blocks:
-    1. Open the generated project
-    1. Build `ALL_BUILD`
-    1. Select `MicroEngine` as the debugging target
-    1. Debug/Run
-1. Open a shell and navigate to the CMake build directory:
-    1. Type `ninja` / `make -j{threads}` and press enter
-    1. Navigate to `MircoEngine`'s build directory (`{repo_path}/Build`)
-    1. To Run: type `./{exe-filename}` and press Enter
-    1. To Debug: type `gdb ./{exe-filename}` and press Enter, at the gdb console type `run` and press Enter
+1. Build and debug/run the executable:
+    * Via the terminal: navigate to the CMake build directory, then:
+        1. Type `ninja` / `make -j{threads}` and press enter
+        1. Navigate to `MircoEngine`'s build directory (`{repo_path}/Build`)
+        1. To Run: type `./{exe-filename}` and press Enter
+        1. To Debug: type `gdb ./{exe-filename}` and press Enter, at the gdb console type `run` and press Enter
+    * If using Code::Blocks:
+        1. Open the generated project
+        1. Build `ALL_BUILD`
+        1. Select `MicroEngine` as the debugging target
+        1. Debug/Run the target
 
 >*Note: Ensure to delete everything in `Build` ***except*** `Resources`, if and when changing build environments on the same `{repo_path}`.*
 
