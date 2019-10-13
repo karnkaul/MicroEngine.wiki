@@ -143,3 +143,14 @@ There are several options, listed in order of increasing complexity (of pre-buil
     1. `git checkout Build/Resources`
 * To reset your changes to a remote branch: `git reset --hard origin/{branch}`
 * To amend the `HEAD` commit: `git commit --amend`
+
+# Building (Compiling)
+## Visual Studio Code with MinGW 64
+
+### Steps 
+1. In VS Code open a terminal and navigate to the directory where CMake built the project: `cd {build path}`
+2. Build the project using: `mingw32-make -j{threads}`
+
+* This creates `{executable}.exe` in the `Build` directory
+* Navigate to the `Build` directory with `cd; cd {repo path}/Build;`
+* Execute: `./{executable}.exe`to run the game
