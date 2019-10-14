@@ -1,4 +1,6 @@
 Welcome to the MicroEngine wiki!
 
 Contents:
-* [Build Setup](https://github.com/karnkaul/MicroEngine/wiki/Build-Setup)
+* [Build Setup](Build-Setup)
+* For Collaborators:
+	* [Branching-Strategy](Branching-Strategy)
