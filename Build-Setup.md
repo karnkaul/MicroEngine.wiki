@@ -1,4 +1,4 @@
-MicroEngine source is configured to support a handful of environments, allowing users freedom in their development tools of choice. (If you are an advanced C++/CMake programmer, you can set it up for any custom environment too.) Only x64 (64-bit) builds are supported; a 32-bit build may work but may exhibit undefined behaviour.
+MicroEngine source is configured to support a handful of environments, allowing users freedom in their development tools of choice. (If you are an advanced C++/CMake programmer, you can set it up for any custom environment too.) Only x64 (64-bit) builds are supported; a 32-bit build may work but may exhibit undefined behaviour. For more information on CMake and C++, visit [this page](CMake-and-CPP-Builds).
 
 **Global Requirements**:
 1. x64 (64-bit) CPU and OS
@@ -32,7 +32,7 @@ There are several options, listed in order of increasing complexity (of pre-buil
 1. [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk)
 1. (Optional) [LLVM](http://releases.llvm.org/download.html) compiler toolchain and [LLVM Visual Studio plugin](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain)
 
-#### Steps
+#### Instructions
 1. Open CMake and configure it:
 	1. Click "Browse Source" and select `{repo_path}`
 	1. Put `{repo_path}/out` (or a subdirectory) as "Where to build the binaries:"
@@ -59,7 +59,7 @@ There are several options, listed in order of increasing complexity (of pre-buil
 1. [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk)
 1. (Optional) [LLVM](http://releases.llvm.org/download.html) compiler toolchain and [Clang Compiler for Windows](https://devblogs.microsoft.com/cppblog/clang-llvm-support-in-visual-studio/)
 
-#### Steps
+#### Instructions
 1. Open Visual Studio, select "Open Folder", and pick `{repo_dir}`
 1. (Optional) Right-click `CMakeLists.txt` and select "CMake Settings for {project_name}":
 	1. Set the toolset to `clang_cl_x64` (if using LLVM/CLang)
@@ -77,7 +77,7 @@ There are several options, listed in order of increasing complexity (of pre-buil
 
 >*Note: `mingw` (32-bit, installs via `mingw-get` / MinGW Installation Manager etc) is ***not supported!*** You must use `mingw64` to successfully compile and link `MicroEngine`.*
 
-#### Steps
+#### Instructions
 1. Open CMake and configure it:
 	1. Click "Browse Source" and select `{repo_path}`
 	1. Put `{repo_path}/out/Debug` (or a subdirectory) as "Where to build the binaries:"
@@ -106,7 +106,7 @@ There are several options, listed in order of increasing complexity (of pre-buil
 1. `g++ 7+`, `make`
 1. (Optional) `clang`, `llvm`, `ninja`, `codeblocks`
 
-#### Steps
+#### Instructions
 1. Open CMake and configure it:
 	1. Click "Browse Source" and select `{repo_path}`
 	1. Put `{repo_path}/out` (or a subdirectory) as "Where to build the binaries:"
@@ -153,7 +153,7 @@ There are several options, listed in order of increasing complexity (of pre-buil
 # Building (Compiling)
 ## Visual Studio Code with MinGW 64
 
-### Steps 
+### Instructions 
 1. In VS Code open a terminal and navigate to the directory where CMake built the project: `cd {build path}`
 2. Build the project using: `mingw32-make -j{threads}`
 
