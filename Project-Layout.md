@@ -16,7 +16,7 @@ Source/						All C++ source
 	Source.cmake			Lists all source files to compile
 [ThirdParty/]				ThirdParty (libraries) root directory
 	[SFML/...]				SFML source
-Tools/...					Shell/python scripts
+Tools/...					Shell/python scripts; place custom executables (like clang-format.exe) here
 .clang-format				clang format rule file (linter)
 .editorconfig				editor config rule file (file format)
 .gitignore

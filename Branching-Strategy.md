@@ -48,7 +48,7 @@ For more information visit [this page](https://help.github.com/en/articles/about
 **Creating Pull Requests:**
 1. `git checkout dev` and ensure working directory is clean
 1. Create a new user branch: `{username}/awesome-feature`
-1. Commit, amend (not the root commit), rebase (on `dev`), push (to `origin/{username}/awesome-feature`), etc
+1. Commit, amend (not the root commit), rebase (on `dev`), run `clang-format,` push (to `origin/{username}/awesome-feature`), etc
 1. When ready, go to GitHub.com and select "New pull request" (ensure branch is up-to-date with `origin/dev` and has no conflicts)
 1. Pick `base:dev` and `compare:{username}/awesome-feature`
 1. Add a meaningful description to the PR (include "close #{Issue}" if applicable)
@@ -64,6 +64,7 @@ For more information visit [this page](https://help.github.com/en/articles/about
 1. Ensure changes conform to [standards](Coding-Standards) and respect `.editorconfig`
 1. Ensure the build passes on all environments you have locally configured
 1. Ensure the executable does not crash under any obvious conditions
+1. Run `Tools/clang-format.sh -r` and ensure there are no changes
 1. Take a decision:
 	1. If all is good, select "Approve"
 	1. Otherwise add comments for the PR author and select "Request changes"

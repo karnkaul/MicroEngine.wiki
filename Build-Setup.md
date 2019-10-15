@@ -4,10 +4,14 @@ MicroEngine source is configured to support a handful of environments, allowing 
 1. x64 (64-bit) CPU and OS
 1. C++17 compiler & tools (linker and runtime)
 1. [CMake 3.13+](https://cmake.org/download/)
-1. Collaborators/Contributors: [Editor Config](https://editorconfig.org) support in your editor / IDE
-	* [VS Code](https://github.com/editorconfig/editorconfig-vscode) (Also available through "Extensions" within the editor)
-	* [Notepad++](https://github.com/editorconfig/editorconfig-notepad-plus-plus#readme)
-	* [Code::Blocks](https://github.com/editorconfig/editorconfig-codeblocks)
+1. Collaborators/Contributors: 
+	1. [Editor Config](https://editorconfig.org) support in your editor / IDE
+		* [VS Code](https://github.com/editorconfig/editorconfig-vscode) (Also available through "Extensions" within the editor)
+		* [Notepad++](https://github.com/editorconfig/editorconfig-notepad-plus-plus#readme)
+		* [Code::Blocks](https://github.com/editorconfig/editorconfig-codeblocks)
+	1. [clang-format](https://llvm.org/builds/) (standalone executable linked at the bottom of the page; rename as `clang-format.exe` and place in `Tools`)
+		* Visual Studio 2019: Formatting > General > Enable ClangFormat
+		* [VS Code](https://marketplace.visualstudio.com/items?itemName=xaver.clang-format)
 
 ## Common
 1. Download and install [CMake 3.13+](https://cmake.org/download/) for your OS (`cmake-gui` is the GUI wrapper on Linux)
@@ -141,6 +145,7 @@ There are several options, listed in order of increasing complexity (of pre-buil
 	1. Open CMake
 	1. Click "Browse Build" and select the output directory previously chosen; CMake will detect and auto-load everything else
 	1. Click Generate
+* Run `clang-format` on all changes/new files
 
 ## Troubleshooting
 * To start from scratch, delete `{repo_path}/{out}` and everything in `{repo_path}/Build` **except** `Resources`
