@@ -30,7 +30,7 @@ C++ source code has these dependencies in order to be built into a binary and su
 
 C++ binary has the following constraints:
 1. Can only run on its target machine
-1. Requires a compatible C Runtime (as the one it was built with)
+1. Requires a compatible C Runtime (with the one it was built using)
 
 Popular (desktop) C/C++ runtimes are:
 1. MSVCRT (Microsoft Visual C++ Runtime)

@@ -158,9 +158,10 @@ There are several options, listed in order of increasing complexity (of pre-buil
 # Building (Compiling)
 ## Visual Studio Code with MinGW 64
 
-### Instructions 
+### Instructions
 1. In VS Code open a terminal and navigate to the directory where CMake built the project: `cd {build path}`
-2. Build the project using: `mingw32-make -j{threads}`
+1. Build the project using: `mingw32-make -j{threads}`
+1. Or, use `Tools/build.sh` (instructions in the script)
 
 * This creates `{executable}.exe` in the `Build` directory
 * Navigate to the `Build` directory with `cd; cd {repo path}/Build;`

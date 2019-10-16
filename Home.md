@@ -1,9 +1,13 @@
 Welcome to the MicroEngine wiki!
 
 Contents:
-* [Build Setup](Build-Setup)
-* [CMake and C++ Builds](CMake-and-CPP-Builds)
+* General
+	* [Build Setup](Build-Setup)
+
 * For Collaborators/Contributors:
+	* [CMake and C++ Builds](CMake-and-CPP-Builds)
+	* [Developer Workflow](Developer-Workflow)
 	* [Project Layout](Project-Layout)
+
 * For Collaborators:
 	* [Branching-Strategy](Branching-Strategy)
