@@ -13,7 +13,7 @@
 
 ## Development Best Practices
 ### Project, Git and GitHub
-1. Familiarise yourself with the [Project Layout](Project-Layout) (Directory Structure only)
+1. Familiarise yourself with the [Project Layout](Project-Layout) (Directory Structure only) and [Coding Standards](Coding-Standards)
 	1. Collaborators: Also the [Branching Strategy](Branching-Strategy)
 1. Check out your appropriate branch before building:
 	1. Collaborators: `dev` by default, unless working on a feature/hotfix/PR/etc

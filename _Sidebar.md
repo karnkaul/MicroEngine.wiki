@@ -4,9 +4,10 @@
 * [Build Setup](Build-Setup)
 
 ## Contributors and Collaborators
-* [CMake and C++ Builds](CMake-and-CPP-Builds)
-* [Project Layout](Project-Layout)
 * [Developer Workflow](Developer-Workflow)
+* [Project Layout](Project-Layout)
+* [CMake and C++ Builds](CMake-and-CPP-Builds)
+* [Coding Standards](Coding-Standards)
 
 ## Collaborators
 * [Branching Strategy](Branching-Strategy)
