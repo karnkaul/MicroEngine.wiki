@@ -48,18 +48,23 @@ For more information visit [this page](https://help.github.com/en/articles/about
 **Creating Pull Requests:**
 1. `git checkout dev` and ensure working directory is clean
 1. Create a new user branch: `{username}/awesome-feature`
-1. Commit, amend (not the root commit), rebase (on `dev`), run `clang-format,` push (to `origin/{username}/awesome-feature`), etc
-1. When ready, go to GitHub.com and select "New pull request" (ensure branch is up-to-date with `origin/dev` and has no conflicts)
-1. Pick `base:dev` and `compare:{username}/awesome-feature`
-1. Add a meaningful description to the PR (include "close #{Issue}" if applicable)
-1. Select a reviewer and wait for them to review your changes
-	1. If they request changes, make them and push another commit (on the same branch, and don't rewrite history any more!)
-	1. Otherwise click "Merge" on the Pull Request
-1. Pull the latest in to your local `dev`, and fast-forward your branch to the merged commit (and delete the branch if required)
+1. Commit, amend (not the root commit), rebase (on `dev`), push (to `origin/{username}/awesome-feature`), etc
+1. When ready:
+	1. Ensure branch is up-to-date with `origin/dev`; merge/rebase if not and resolve all conflicts
+	1. Ensure user code is warning-free
+	1. Run `Tools/clang-format.sh -r`
+	1. Go to GitHub.com and select "New pull request" 
+	1. Pick `base:dev` and `compare:{username}/awesome-feature`
+	1. Add a meaningful description to the PR (include "close #{Issue}" if applicable)
+	1. Select a reviewer and wait for them to review your changes
+		1. If they request changes, make them and push another commit (on the same branch, and don't rewrite history any more!)
+		1. Otherwise click "Merge" on the Pull Request
+	1. Pull the latest in to your local `dev`, and fast-forward your branch to the merged commit (and delete the branch if required)
 
 **Reviewing Pull Requests (to `origin/dev`):**
 1. Ensure the target branch is `dev` (not `master`), and the compare branch is up-to-date with it
-1. Ensure linked issue is correct (and add/edit if necessary)
+1. Ensure linked issue (if present) is correct (and add/edit if necessary)
+1. Ensure all configured status checks pass (`build`, `build_release`, etc), if any
 1. Checkout the compare branch (`{username}/awesome-feature`)
 1. Ensure changes conform to [standards](Coding-Standards) and respect `.editorconfig`
 1. Ensure the build passes on all environments you have locally configured

@@ -2,26 +2,26 @@
 ```
 // [file] => Ignored
 
-.CMake/...					CMake helper scripts
-.github/...					GitHub specific files
-[Build/...]					MicroEngine (executable) build directory
-	[Lib/...]				ThirdParty (libraries) build directory
-	Resources/...			Executable (runtime) resources
-[Include/]					ThirdParty development headers
-	[SFML/...]				SFML headers (downloaded)
-[out/...]					Local scratch/CMake root directory
-Source/						All C++ source
-	Game/...				All Game source
-	Main.cpp				main()
-	Source.cmake			Lists all source files to compile
-[ThirdParty/]				ThirdParty (libraries) root directory
-	[SFML/...]				SFML source
-Tools/...					Shell/python scripts; place custom executables (like clang-format.exe) here
-.clang-format				clang format rule file (linter)
-.editorconfig				editor config rule file (file format)
+.CMake/...			CMake helper scripts
+.github/...			GitHub specific files
+[Build/...]			MicroEngine (executable) build directory
+	[Lib/...]		ThirdParty (libraries) build directory
+	Resources/...		Executable (runtime) resources
+[Include/]			ThirdParty development headers
+	[SFML/...]		SFML headers (downloaded)
+[out/...]			Local scratch/CMake root directory
+Source/				All C++ source
+	Game/...		All Game source
+	Main.cpp		main()
+	Source.cmake		Lists all source files to compile
+[ThirdParty/]			ThirdParty (libraries) root directory
+	[SFML/...]		SFML source
+Tools/...			Shell/python scripts; place custom executables (like clang-format.exe) here
+.clang-format			clang format rule file (linter)
+.editorconfig			editor config rule file (file format)
 .gitignore
-.gitmodules					configuration for submodules (READ-ONLY!)
-CMakeLists.txt				Root CMake script for MicroEngine
+.gitmodules			configuration for submodules (READ-ONLY!)
+CMakeLists.txt			Root CMake script for MicroEngine
 ```
 
 ### Third Party Dependencies
