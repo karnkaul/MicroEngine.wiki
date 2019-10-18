@@ -21,6 +21,7 @@
 1. Never commit work directly in a persistent branch; create a user branch first
 1. Keep user branches up to date with the changes in the trunk (the branch from which it originally diverged)
 1. Request merging of completed work via Pull Requests, don't push directly to trunk branches
+1. Always push branch deletions to `origin` too; similarly, `git fetch --prune` occasionally to delete stale remote branches (local checkouts of such branches will require manual deletions)
 1. Avoid changing files in `Build/Resources/` once in the commit history; every change will bloat the repo size
 
 ### C++
@@ -31,3 +32,16 @@
 1. Explicitly define default constructors/destructors for classes in CPP files, in order to avoid confusing compiler complaints when attempting to forward declare `unique_ptr`s
 1. Ensure all referenced STL headers are included in a CPP file; this will sometimes sneak through on Windows compilers and only be caught on Linux
 1. Never store pointers obtained via handles beyond scoped blocks of code (`{ // obtain > use > out-of-scope }`)
+
+## External Resources
+* [Git SCM Book](https://git-scm.com/book/en/v2)
+* [Cheat Sheet of C++11/14/17/20 features](https://github.com/AnthonyCalandra/modern-cpp-features)
+* [YouTube - Programming Languages (playlist)](https://www.youtube.com/watch?v=vjtywpx2SDY&list=PL7141DE955793D3F0)
+* [YouTube - Juice it or Lose it](https://www.youtube.com/watch?v=Fy0aCDmgnxg)
+* Game Programming Patterns:
+	* [Command](http://gameprogrammingpatterns.com/command.html)
+	* [Subclass Sandbox](http://gameprogrammingpatterns.com/subclass-sandbox.html) - `GameObject`, `GameWorld`
+	* [State (Machine)](http://gameprogrammingpatterns.com/state.html) - `GameWorld` functions a bit like a state machine
+	* [Game Loop](http://gameprogrammingpatterns.com/game-loop.html) - Used pretty much as is
+	* [Update Method](http://gameprogrammingpatterns.com/update-method.html) - `Tick(Time dt)`
+	* [Object Pool](http://gameprogrammingpatterns.com/object-pool.html) - Useful for controlling large numbers of (identical) objects dynamically
