@@ -28,6 +28,7 @@ Prefixes:
 	* Optionals: `o`
 	* (Raw) Pointers: `p`
 	* `std::unique_ptr`: `u`
+	* Handles : `h`
 
 #### Functions
 Function names are in `PascalCase` and describe what they do/what they return. Forms:
